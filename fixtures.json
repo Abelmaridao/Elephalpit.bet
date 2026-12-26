@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T02:52:22.342Z",
-  "lastSuccessAt": "2026-12-26T02:52:22.342Z",
+  "generatedAt": "2026-12-26T09:40:27.188Z",
+  "lastSuccessAt": "2026-12-26T09:40:27.188Z",
   "lastFinalAt": "2026-12-26T01:27:45.941Z",
   "windowDays": 7,
   "leagues": [
@@ -108,7 +108,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -215,7 +215,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -368,7 +368,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -475,7 +475,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -607,7 +607,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -714,7 +714,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -867,7 +867,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -974,7 +974,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -1127,7 +1127,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -1234,7 +1234,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -1387,7 +1387,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -1494,7 +1494,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -1647,7 +1647,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -1754,7 +1754,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -1886,7 +1886,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -1993,7 +1993,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -2146,7 +2146,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -2253,7 +2253,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -2406,7 +2406,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -2513,7 +2513,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -2645,7 +2645,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -2752,7 +2752,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -2884,7 +2884,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -2991,7 +2991,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -3144,7 +3144,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -3251,7 +3251,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -3404,7 +3404,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -3511,7 +3511,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -3643,7 +3643,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -3750,7 +3750,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -3882,7 +3882,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -3989,7 +3989,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -4142,7 +4142,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -4249,7 +4249,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -4402,7 +4402,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -4509,7 +4509,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -4641,7 +4641,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -4748,7 +4748,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -4901,7 +4901,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -5008,7 +5008,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -5140,7 +5140,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -5247,7 +5247,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -5400,7 +5400,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -5507,7 +5507,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -5660,7 +5660,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -5767,7 +5767,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -5920,7 +5920,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -6027,7 +6027,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -6159,7 +6159,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -6266,7 +6266,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -6419,7 +6419,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -6526,7 +6526,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -6679,7 +6679,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -6793,7 +6793,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -6946,7 +6946,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -7053,7 +7053,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -7206,7 +7206,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -7313,7 +7313,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -7445,7 +7445,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -7552,7 +7552,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -7705,7 +7705,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -7819,7 +7819,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -7972,7 +7972,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -8086,7 +8086,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -8239,7 +8239,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -8353,7 +8353,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -8506,7 +8506,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -8620,7 +8620,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -8763,7 +8763,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -8877,7 +8877,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -9030,7 +9030,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -9144,7 +9144,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -9287,7 +9287,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -9401,7 +9401,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -9544,7 +9544,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -9658,7 +9658,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -9811,7 +9811,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -9925,7 +9925,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -10078,7 +10078,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -10192,7 +10192,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -10335,7 +10335,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -10442,7 +10442,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -10595,7 +10595,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -10709,7 +10709,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -10852,7 +10852,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -10959,7 +10959,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -11112,7 +11112,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -11219,7 +11219,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -11372,7 +11372,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -11479,7 +11479,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -11611,7 +11611,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -11718,7 +11718,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -11871,7 +11871,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -11978,7 +11978,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -12131,7 +12131,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -12238,7 +12238,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -12391,7 +12391,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -12498,7 +12498,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -12651,7 +12651,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -12758,7 +12758,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -12890,7 +12890,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -12997,7 +12997,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -13150,7 +13150,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -13264,7 +13264,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -13407,7 +13407,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -13521,7 +13521,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -13674,7 +13674,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -13788,7 +13788,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -13931,7 +13931,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -14045,7 +14045,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -14198,7 +14198,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -14312,7 +14312,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -14465,7 +14465,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -14579,7 +14579,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -14732,7 +14732,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -14846,7 +14846,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -14999,7 +14999,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -15113,7 +15113,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -15256,7 +15256,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -15370,7 +15370,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -15523,7 +15523,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -15637,7 +15637,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -15780,7 +15780,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -15894,7 +15894,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -16037,7 +16037,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -16151,7 +16151,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -16294,7 +16294,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-26T02:52:22.342Z",
+        "created_at": "2026-12-26T09:40:27.188Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -16401,7 +16401,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -16663,7 +16663,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -16923,7 +16923,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -17162,7 +17162,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -17422,7 +17422,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -17682,7 +17682,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -17942,7 +17942,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -18202,7 +18202,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -18462,7 +18462,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -18701,7 +18701,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -18961,7 +18961,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -19221,7 +19221,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -19460,7 +19460,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -19699,7 +19699,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -19959,7 +19959,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -20219,7 +20219,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -20479,7 +20479,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -20739,7 +20739,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -20999,7 +20999,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -21259,7 +21259,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -21519,7 +21519,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -21779,7 +21779,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -22039,7 +22039,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -22299,7 +22299,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -22538,7 +22538,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -22777,7 +22777,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -23037,7 +23037,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -23297,7 +23297,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -23536,7 +23536,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -23796,7 +23796,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -24035,7 +24035,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -24295,7 +24295,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -24534,7 +24534,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -24794,7 +24794,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -25054,7 +25054,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -25314,7 +25314,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -25574,7 +25574,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -25834,7 +25834,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -26094,7 +26094,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -26354,7 +26354,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -26614,7 +26614,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -26874,7 +26874,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -27134,7 +27134,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -27394,7 +27394,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -27654,7 +27654,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -27914,7 +27914,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -28153,7 +28153,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -28392,7 +28392,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -28652,7 +28652,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -28891,7 +28891,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -29130,7 +29130,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -29369,7 +29369,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -29629,7 +29629,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -29889,7 +29889,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -30128,7 +30128,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -30388,7 +30388,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -30648,7 +30648,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -30887,7 +30887,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -31147,7 +31147,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -31386,7 +31386,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -31646,7 +31646,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -31885,7 +31885,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -32145,7 +32145,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -32384,7 +32384,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -32644,7 +32644,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -32883,7 +32883,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -33143,7 +33143,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -33403,7 +33403,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -33663,7 +33663,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -33902,7 +33902,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -34141,7 +34141,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -34401,7 +34401,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -34640,7 +34640,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -34900,7 +34900,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -35139,7 +35139,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -35399,7 +35399,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -35659,7 +35659,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -35919,7 +35919,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -36179,7 +36179,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -36439,7 +36439,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -36699,7 +36699,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -36938,7 +36938,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -37198,7 +37198,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -37458,7 +37458,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -37718,7 +37718,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -37978,7 +37978,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -38217,7 +38217,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -38477,7 +38477,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -38737,7 +38737,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -38997,7 +38997,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -39257,7 +39257,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -39517,7 +39517,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -39756,7 +39756,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -40016,7 +40016,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -40255,7 +40255,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -40515,7 +40515,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -40775,7 +40775,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -41035,7 +41035,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -41295,7 +41295,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -41555,7 +41555,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -41815,7 +41815,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -42054,7 +42054,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -42314,7 +42314,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -42574,7 +42574,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -42834,7 +42834,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -43094,7 +43094,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -43333,7 +43333,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -43593,7 +43593,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -43853,7 +43853,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -44113,7 +44113,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -44373,7 +44373,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -44612,7 +44612,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -44851,7 +44851,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -45090,7 +45090,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -45350,7 +45350,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -45610,7 +45610,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -45849,7 +45849,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -46109,7 +46109,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -46369,7 +46369,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -46629,7 +46629,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -46889,7 +46889,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -47149,7 +47149,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -47409,7 +47409,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -47648,7 +47648,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -47908,7 +47908,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -48168,7 +48168,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -48428,7 +48428,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -48667,7 +48667,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -48927,7 +48927,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -49187,7 +49187,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -49426,7 +49426,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -49665,7 +49665,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -49904,7 +49904,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -50143,7 +50143,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -50403,7 +50403,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -50663,7 +50663,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -50923,7 +50923,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -51162,7 +51162,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -51422,7 +51422,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -51682,7 +51682,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -51942,7 +51942,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-26T02:52:22.342Z",
+      "updated_at": "2026-12-26T09:40:27.188Z",
       "source": "football-data.org",
       "recent": {
         "home": [
