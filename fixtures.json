@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T14:00:29.565Z",
-  "lastSuccessAt": "2026-12-30T14:00:29.565Z",
+  "generatedAt": "2026-12-30T21:10:38.252Z",
+  "lastSuccessAt": "2026-12-30T21:10:38.252Z",
   "lastFinalAt": "2026-12-30T02:01:22.289Z",
   "windowDays": 7,
   "leagues": [
@@ -17,7 +17,7 @@
       "name": "Premier League",
       "country": "Inglaterra",
       "ok": true,
-      "count": 25,
+      "count": 29,
       "error": null
     },
     {
@@ -49,7 +49,7 @@
       "name": "Serie A",
       "country": "Itália",
       "ok": true,
-      "count": 16,
+      "count": 18,
       "error": null
     },
     {
@@ -65,7 +65,7 @@
       "name": "Primeira Liga",
       "country": "Portugal",
       "ok": true,
-      "count": 10,
+      "count": 7,
       "error": null
     },
     {
@@ -86,765 +86,6 @@
     }
   ],
   "matches": [
-    {
-      "id": "567399",
-      "competition_id": "PPL",
-      "competitions": {
-        "name": "Primeira Liga",
-        "country": "Portugal"
-      },
-      "home_team_id": 5575,
-      "away_team_id": 5613,
-      "home_team": "CS Marítimo",
-      "away_team": "Sporting Clube de Braga",
-      "home_logo": "https://crests.football-data.org/5575.png",
-      "away_logo": "https://crests.football-data.org/5613.png",
-      "kickoff_utc": "2026-12-28T18:00:00.000Z",
-      "time_confirmed": true,
-      "status": "FT",
-      "home_goals": 0,
-      "away_goals": 2,
-      "home_ht": 0,
-      "away_ht": 0,
-      "analysis": {
-        "model_version": "poisson-v2",
-        "created_at": "2026-12-28T16:12:18.579Z",
-        "result": {
-          "ok": true,
-          "model": "poisson-v2",
-          "lambda": {
-            "home": 1.1991,
-            "away": 2.0829
-          },
-          "result": {
-            "home": 0.2141,
-            "draw": 0.209,
-            "away": 0.5769
-          },
-          "totals": {
-            "over_0_5": 0.9624,
-            "over_1_5": 0.8392,
-            "over_2_5": 0.6369,
-            "over_3_5": 0.4157,
-            "under_1_5": 0.1608,
-            "under_2_5": 0.3631,
-            "under_3_5": 0.5843
-          },
-          "btts": {
-            "yes": 0.6115,
-            "no": 0.3885
-          },
-          "halftime": {
-            "home": 0.2041,
-            "draw": 0.3593,
-            "away": 0.4366
-          },
-          "teamGoals": {
-            "home": {
-              "0": 0.3015,
-              "1": 0.3615,
-              "2": 0.2167,
-              "3+": 0.1203
-            },
-            "away": {
-              "0": 0.1246,
-              "1": 0.2595,
-              "2": 0.2702,
-              "3+": 0.3458
-            }
-          },
-          "exactScores": [
-            {
-              "score": "1-2",
-              "p": 0.0977
-            },
-            {
-              "score": "1-1",
-              "p": 0.0938
-            },
-            {
-              "score": "0-2",
-              "p": 0.0815
-            },
-            {
-              "score": "0-1",
-              "p": 0.0782
-            },
-            {
-              "score": "1-3",
-              "p": 0.0678
-            }
-          ],
-          "productiveHalf": {
-            "first": 0.317,
-            "draw": 0.2278,
-            "second": 0.4551
-          },
-          "bothHalves": {
-            "home": {
-              "yes": 0.2014,
-              "no": 0.7986
-            },
-            "away": {
-              "yes": 0.4149,
-              "no": 0.5851
-            }
-          },
-          "reach": {
-            "ge3": 0.6369,
-            "ge4": 0.4157,
-            "ge5": 0.2341,
-            "ge6": 0.115
-          },
-          "min10": {
-            "home": 0.0929,
-            "draw": 0.7383,
-            "away": 0.1688
-          },
-          "firstToScore": {
-            "home": 0.3516,
-            "away": 0.6108,
-            "none": 0.0376
-          },
-          "quality": {
-            "homeMatches": 12,
-            "awayMatches": 12,
-            "level": "boa"
-          },
-          "h2h": null
-        }
-      },
-      "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
-      "source": "football-data.org",
-      "recent": {
-        "home": [
-          {
-            "h": "Amadora",
-            "a": "Marítimo",
-            "hg": 1,
-            "ag": 1,
-            "hl": "https://crests.football-data.org/9136.png",
-            "al": "https://crests.football-data.org/5575.png",
-            "side": "a",
-            "date": "2026-12-20T18:00:00Z"
-          },
-          {
-            "h": "Marítimo",
-            "a": "Rio Ave",
-            "hg": 1,
-            "ag": 2,
-            "hl": "https://crests.football-data.org/5575.png",
-            "al": "https://crests.football-data.org/496.png",
-            "side": "h",
-            "date": "2026-12-12T18:00:00Z"
-          },
-          {
-            "h": "Sporting CP",
-            "a": "Marítimo",
-            "hg": 3,
-            "ag": 2,
-            "hl": "https://crests.football-data.org/498.png",
-            "al": "https://crests.football-data.org/5575.png",
-            "side": "a",
-            "date": "2026-12-04T20:15:00Z"
-          },
-          {
-            "h": "Marítimo",
-            "a": "CD Nacional",
-            "hg": 1,
-            "ag": 2,
-            "hl": "https://crests.football-data.org/5575.png",
-            "al": "https://crests.football-data.org/5529.png",
-            "side": "h",
-            "date": "2026-11-27T20:15:00Z"
-          },
-          {
-            "h": "Marítimo",
-            "a": "Santa Clara",
-            "hg": 0,
-            "ag": 2,
-            "hl": "https://crests.football-data.org/5575.png",
-            "al": "https://crests.football-data.org/5530.png",
-            "side": "h",
-            "date": "2026-11-01T18:00:00Z"
-          }
-        ],
-        "away": [
-          {
-            "h": "Braga",
-            "a": "Acad. Viseu",
-            "hg": 3,
-            "ag": 2,
-            "hl": "https://crests.football-data.org/5613.png",
-            "al": "https://crests.football-data.org/5527.png",
-            "side": "h",
-            "date": "2026-12-22T18:45:00Z"
-          },
-          {
-            "h": "SL Benfica",
-            "a": "Braga",
-            "hg": 3,
-            "ag": 2,
-            "hl": "https://crests.football-data.org/1903.png",
-            "al": "https://crests.football-data.org/5613.png",
-            "side": "a",
-            "date": "2026-12-14T20:15:00Z"
-          },
-          {
-            "h": "Braga",
-            "a": "Arouca",
-            "hg": 3,
-            "ag": 2,
-            "hl": "https://crests.football-data.org/5613.png",
-            "al": "https://crests.football-data.org/712.png",
-            "side": "h",
-            "date": "2026-12-05T20:30:00Z"
-          },
-          {
-            "h": "Casa Pia",
-            "a": "Braga",
-            "hg": 1,
-            "ag": 1,
-            "hl": "https://crests.football-data.org/6618.png",
-            "al": "https://crests.football-data.org/5613.png",
-            "side": "a",
-            "date": "2026-11-30T20:15:00Z"
-          },
-          {
-            "h": "Rio Ave",
-            "a": "Braga",
-            "hg": 0,
-            "ag": 1,
-            "hl": "https://crests.football-data.org/496.png",
-            "al": "https://crests.football-data.org/5613.png",
-            "side": "a",
-            "date": "2026-11-08T20:30:00Z"
-          }
-        ],
-        "h2h": []
-      }
-    },
-    {
-      "id": "567398",
-      "competition_id": "PPL",
-      "competitions": {
-        "name": "Primeira Liga",
-        "country": "Portugal"
-      },
-      "home_team_id": 5533,
-      "away_team_id": 712,
-      "home_team": "Gil Vicente FC",
-      "away_team": "FC Arouca",
-      "home_logo": "https://crests.football-data.org/5533.png",
-      "away_logo": "https://crests.football-data.org/712.png",
-      "kickoff_utc": "2026-12-28T18:45:00.000Z",
-      "time_confirmed": true,
-      "status": "FT",
-      "home_goals": 1,
-      "away_goals": 1,
-      "home_ht": 1,
-      "away_ht": 1,
-      "analysis": {
-        "model_version": "poisson-v2",
-        "created_at": "2026-12-28T16:12:18.579Z",
-        "result": {
-          "ok": true,
-          "model": "poisson-v2",
-          "lambda": {
-            "home": 1.0353,
-            "away": 1.016
-          },
-          "result": {
-            "home": 0.3531,
-            "draw": 0.3038,
-            "away": 0.3431
-          },
-          "totals": {
-            "over_0_5": 0.8714,
-            "over_1_5": 0.6077,
-            "over_2_5": 0.3372,
-            "over_3_5": 0.1523,
-            "under_1_5": 0.3923,
-            "under_2_5": 0.6628,
-            "under_3_5": 0.8477
-          },
-          "btts": {
-            "yes": 0.4114,
-            "no": 0.5886
-          },
-          "halftime": {
-            "home": 0.2597,
-            "draw": 0.4865,
-            "away": 0.2537
-          },
-          "teamGoals": {
-            "home": {
-              "0": 0.3551,
-              "1": 0.3677,
-              "2": 0.1903,
-              "3+": 0.0869
-            },
-            "away": {
-              "0": 0.362,
-              "1": 0.3678,
-              "2": 0.1869,
-              "3+": 0.0833
-            }
-          },
-          "exactScores": [
-            {
-              "score": "1-1",
-              "p": 0.1352
-            },
-            {
-              "score": "1-0",
-              "p": 0.1331
-            },
-            {
-              "score": "0-1",
-              "p": 0.1306
-            },
-            {
-              "score": "0-0",
-              "p": 0.1286
-            },
-            {
-              "score": "2-1",
-              "p": 0.07
-            }
-          ],
-          "productiveHalf": {
-            "first": 0.2961,
-            "draw": 0.3016,
-            "second": 0.4022
-          },
-          "bothHalves": {
-            "home": {
-              "yes": 0.1617,
-              "no": 0.8383
-            },
-            "away": {
-              "yes": 0.1571,
-              "no": 0.8429
-            }
-          },
-          "reach": {
-            "ge3": 0.3372,
-            "ge4": 0.1523,
-            "ge5": 0.0574,
-            "ge6": 0.0185
-          },
-          "min10": {
-            "home": 0.0893,
-            "draw": 0.8231,
-            "away": 0.0876
-          },
-          "firstToScore": {
-            "home": 0.4398,
-            "away": 0.4316,
-            "none": 0.1286
-          },
-          "quality": {
-            "homeMatches": 12,
-            "awayMatches": 12,
-            "level": "boa"
-          },
-          "h2h": null
-        }
-      },
-      "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
-      "source": "football-data.org",
-      "recent": {
-        "home": [
-          {
-            "h": "Alverca",
-            "a": "Gil Vicente",
-            "hg": 0,
-            "ag": 1,
-            "hl": "https://crests.football-data.org/7822.png",
-            "al": "https://crests.football-data.org/5533.png",
-            "side": "a",
-            "date": "2026-12-19T18:00:00Z"
-          },
-          {
-            "h": "Gil Vicente",
-            "a": "Sporting CP",
-            "hg": 0,
-            "ag": 4,
-            "hl": "https://crests.football-data.org/5533.png",
-            "al": "https://crests.football-data.org/498.png",
-            "side": "h",
-            "date": "2026-12-12T20:30:00Z"
-          },
-          {
-            "h": "Amadora",
-            "a": "Gil Vicente",
-            "hg": 1,
-            "ag": 0,
-            "hl": "https://crests.football-data.org/9136.png",
-            "al": "https://crests.football-data.org/5533.png",
-            "side": "a",
-            "date": "2026-12-06T15:30:00Z"
-          },
-          {
-            "h": "Gil Vicente",
-            "a": "Estoril Praia",
-            "hg": 4,
-            "ag": 1,
-            "hl": "https://crests.football-data.org/5533.png",
-            "al": "https://crests.football-data.org/582.png",
-            "side": "h",
-            "date": "2026-11-29T18:00:00Z"
-          },
-          {
-            "h": "Santa Clara",
-            "a": "Gil Vicente",
-            "hg": 1,
-            "ag": 2,
-            "hl": "https://crests.football-data.org/5530.png",
-            "al": "https://crests.football-data.org/5533.png",
-            "side": "a",
-            "date": "2026-11-08T15:30:00Z"
-          }
-        ],
-        "away": [
-          {
-            "h": "Arouca",
-            "a": "Casa Pia",
-            "hg": 1,
-            "ag": 1,
-            "hl": "https://crests.football-data.org/712.png",
-            "al": "https://crests.football-data.org/6618.png",
-            "side": "h",
-            "date": "2026-12-19T20:30:00Z"
-          },
-          {
-            "h": "Acad. Viseu",
-            "a": "Arouca",
-            "hg": 1,
-            "ag": 1,
-            "hl": "https://crests.football-data.org/5527.png",
-            "al": "https://crests.football-data.org/712.png",
-            "side": "a",
-            "date": "2026-12-11T20:15:00Z"
-          },
-          {
-            "h": "Braga",
-            "a": "Arouca",
-            "hg": 3,
-            "ag": 2,
-            "hl": "https://crests.football-data.org/5613.png",
-            "al": "https://crests.football-data.org/712.png",
-            "side": "a",
-            "date": "2026-12-05T20:30:00Z"
-          },
-          {
-            "h": "Arouca",
-            "a": "Rio Ave",
-            "hg": 0,
-            "ag": 0,
-            "hl": "https://crests.football-data.org/712.png",
-            "al": "https://crests.football-data.org/496.png",
-            "side": "h",
-            "date": "2026-11-28T15:30:00Z"
-          },
-          {
-            "h": "Famalicão",
-            "a": "Arouca",
-            "hg": 1,
-            "ag": 0,
-            "hl": "https://crests.football-data.org/5531.png",
-            "al": "https://crests.football-data.org/712.png",
-            "side": "a",
-            "date": "2026-11-06T20:45:00Z"
-          }
-        ],
-        "h2h": [
-          {
-            "h": "Gil Vicente",
-            "a": "Arouca",
-            "hg": 1,
-            "ag": 3,
-            "hl": "https://crests.football-data.org/5533.png",
-            "al": "https://crests.football-data.org/712.png",
-            "side": "h",
-            "date": "2026-05-11T19:15:00Z"
-          },
-          {
-            "h": "Arouca",
-            "a": "Gil Vicente",
-            "hg": 2,
-            "ag": 2,
-            "hl": "https://crests.football-data.org/712.png",
-            "al": "https://crests.football-data.org/5533.png",
-            "side": "a",
-            "date": "2025-12-28T15:30:00Z"
-          }
-        ]
-      }
-    },
-    {
-      "id": "567394",
-      "competition_id": "PPL",
-      "competitions": {
-        "name": "Primeira Liga",
-        "country": "Portugal"
-      },
-      "home_team_id": 503,
-      "away_team_id": 5529,
-      "home_team": "FC Porto",
-      "away_team": "CD Nacional",
-      "home_logo": "https://crests.football-data.org/503.png",
-      "away_logo": "https://crests.football-data.org/5529.png",
-      "kickoff_utc": "2026-12-28T20:45:00.000Z",
-      "time_confirmed": true,
-      "status": "FT",
-      "home_goals": 3,
-      "away_goals": 1,
-      "home_ht": 2,
-      "away_ht": 1,
-      "analysis": {
-        "model_version": "poisson-v2",
-        "created_at": "2026-12-28T16:12:18.579Z",
-        "result": {
-          "ok": true,
-          "model": "poisson-v2",
-          "lambda": {
-            "home": 2.5111,
-            "away": 0.8237
-          },
-          "result": {
-            "home": 0.7409,
-            "draw": 0.1574,
-            "away": 0.1017
-          },
-          "totals": {
-            "over_0_5": 0.9644,
-            "over_1_5": 0.8456,
-            "over_2_5": 0.6475,
-            "over_3_5": 0.4273,
-            "under_1_5": 0.1544,
-            "under_2_5": 0.3525,
-            "under_3_5": 0.5727
-          },
-          "btts": {
-            "yes": 0.5156,
-            "no": 0.4844
-          },
-          "halftime": {
-            "home": 0.5523,
-            "draw": 0.3266,
-            "away": 0.1211
-          },
-          "teamGoals": {
-            "home": {
-              "0": 0.0812,
-              "1": 0.2038,
-              "2": 0.2559,
-              "3+": 0.459
-            },
-            "away": {
-              "0": 0.4388,
-              "1": 0.3614,
-              "2": 0.1489,
-              "3+": 0.0509
-            }
-          },
-          "exactScores": [
-            {
-              "score": "2-0",
-              "p": 0.1123
-            },
-            {
-              "score": "3-0",
-              "p": 0.094
-            },
-            {
-              "score": "2-1",
-              "p": 0.0925
-            },
-            {
-              "score": "1-0",
-              "p": 0.0895
-            },
-            {
-              "score": "3-1",
-              "p": 0.0774
-            }
-          ],
-          "productiveHalf": {
-            "first": 0.3175,
-            "draw": 0.2257,
-            "second": 0.4568
-          },
-          "bothHalves": {
-            "home": {
-              "yes": 0.5068,
-              "no": 0.4932
-            },
-            "away": {
-              "yes": 0.1128,
-              "no": 0.8872
-            }
-          },
-          "reach": {
-            "ge3": 0.6475,
-            "ge4": 0.4273,
-            "ge5": 0.2437,
-            "ge6": 0.1213
-          },
-          "min10": {
-            "home": 0.2065,
-            "draw": 0.7313,
-            "away": 0.0621
-          },
-          "firstToScore": {
-            "home": 0.7262,
-            "away": 0.2382,
-            "none": 0.0356
-          },
-          "quality": {
-            "homeMatches": 12,
-            "awayMatches": 12,
-            "level": "boa"
-          },
-          "h2h": null
-        }
-      },
-      "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
-      "source": "football-data.org",
-      "recent": {
-        "home": [
-          {
-            "h": "Famalicão",
-            "a": "Porto",
-            "hg": 3,
-            "ag": 4,
-            "hl": "https://crests.football-data.org/5531.png",
-            "al": "https://crests.football-data.org/503.png",
-            "side": "a",
-            "date": "2026-12-21T20:45:00Z"
-          },
-          {
-            "h": "Porto",
-            "a": "Amadora",
-            "hg": 3,
-            "ag": 2,
-            "hl": "https://crests.football-data.org/503.png",
-            "al": "https://crests.football-data.org/9136.png",
-            "side": "h",
-            "date": "2026-12-13T20:30:00Z"
-          },
-          {
-            "h": "Santa Clara",
-            "a": "Porto",
-            "hg": 2,
-            "ag": 2,
-            "hl": "https://crests.football-data.org/5530.png",
-            "al": "https://crests.football-data.org/503.png",
-            "side": "a",
-            "date": "2026-12-05T18:00:00Z"
-          },
-          {
-            "h": "Porto",
-            "a": "Sporting CP",
-            "hg": 2,
-            "ag": 0,
-            "hl": "https://crests.football-data.org/503.png",
-            "al": "https://crests.football-data.org/498.png",
-            "side": "h",
-            "date": "2026-11-29T20:30:00Z"
-          },
-          {
-            "h": "Vitória SC",
-            "a": "Porto",
-            "hg": 1,
-            "ag": 2,
-            "hl": "https://crests.football-data.org/5543.png",
-            "al": "https://crests.football-data.org/503.png",
-            "side": "a",
-            "date": "2026-11-08T18:00:00Z"
-          }
-        ],
-        "away": [
-          {
-            "h": "CD Nacional",
-            "a": "Moreirense",
-            "hg": 1,
-            "ag": 1,
-            "hl": "https://crests.football-data.org/5529.png",
-            "al": "https://crests.football-data.org/583.png",
-            "side": "h",
-            "date": "2026-12-20T15:30:00Z"
-          },
-          {
-            "h": "Casa Pia",
-            "a": "CD Nacional",
-            "hg": 0,
-            "ag": 1,
-            "hl": "https://crests.football-data.org/6618.png",
-            "al": "https://crests.football-data.org/5529.png",
-            "side": "a",
-            "date": "2026-12-13T15:30:00Z"
-          },
-          {
-            "h": "CD Nacional",
-            "a": "SL Benfica",
-            "hg": 0,
-            "ag": 4,
-            "hl": "https://crests.football-data.org/5529.png",
-            "al": "https://crests.football-data.org/1903.png",
-            "side": "h",
-            "date": "2026-12-05T15:30:00Z"
-          },
-          {
-            "h": "Marítimo",
-            "a": "CD Nacional",
-            "hg": 1,
-            "ag": 2,
-            "hl": "https://crests.football-data.org/5575.png",
-            "al": "https://crests.football-data.org/5529.png",
-            "side": "a",
-            "date": "2026-11-27T20:15:00Z"
-          },
-          {
-            "h": "CD Nacional",
-            "a": "Acad. Viseu",
-            "hg": 1,
-            "ag": 0,
-            "hl": "https://crests.football-data.org/5529.png",
-            "al": "https://crests.football-data.org/5527.png",
-            "side": "h",
-            "date": "2026-11-08T15:30:00Z"
-          }
-        ],
-        "h2h": [
-          {
-            "h": "CD Nacional",
-            "a": "Porto",
-            "hg": 0,
-            "ag": 1,
-            "hl": "https://crests.football-data.org/5529.png",
-            "al": "https://crests.football-data.org/503.png",
-            "side": "a",
-            "date": "2026-02-15T15:30:00Z"
-          },
-          {
-            "h": "Porto",
-            "a": "CD Nacional",
-            "hg": 1,
-            "ag": 0,
-            "hl": "https://crests.football-data.org/503.png",
-            "al": "https://crests.football-data.org/5529.png",
-            "side": "h",
-            "date": "2025-09-13T17:00:00Z"
-          }
-        ]
-      }
-    },
     {
       "id": "562044",
       "competition_id": "ELC",
@@ -981,7 +222,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -1241,7 +482,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -1501,7 +742,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -1740,7 +981,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -2007,7 +1248,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -2274,7 +1515,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -2541,7 +1782,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -2808,7 +2049,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -3065,7 +2306,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -3332,7 +2573,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -3589,7 +2830,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -3846,7 +3087,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -4113,7 +3354,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -4380,7 +3621,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -4630,7 +3871,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -4897,7 +4138,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -5147,7 +4388,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -5293,11 +4534,11 @@
       "away_logo": "https://crests.football-data.org/57.png",
       "kickoff_utc": "2026-12-30T19:30:00.000Z",
       "time_confirmed": true,
-      "status": "NS",
-      "home_goals": null,
-      "away_goals": null,
-      "home_ht": null,
-      "away_ht": null,
+      "status": "LIVE",
+      "home_goals": 1,
+      "away_goals": 2,
+      "home_ht": 1,
+      "away_ht": 2,
       "analysis": {
         "model_version": "poisson-v2",
         "created_at": "2026-12-30T14:00:29.565Z",
@@ -5407,7 +4648,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -5553,11 +4794,11 @@
       "away_logo": "https://crests.football-data.org/402.png",
       "kickoff_utc": "2026-12-30T19:30:00.000Z",
       "time_confirmed": true,
-      "status": "NS",
-      "home_goals": null,
-      "away_goals": null,
-      "home_ht": null,
-      "away_ht": null,
+      "status": "LIVE",
+      "home_goals": 1,
+      "away_goals": 2,
+      "home_ht": 1,
+      "away_ht": 2,
       "analysis": {
         "model_version": "poisson-v2",
         "created_at": "2026-12-30T14:00:29.565Z",
@@ -5667,7 +4908,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -5792,11 +5033,11 @@
       "away_logo": "https://crests.football-data.org/351.png",
       "kickoff_utc": "2026-12-30T19:30:00.000Z",
       "time_confirmed": true,
-      "status": "NS",
-      "home_goals": null,
-      "away_goals": null,
-      "home_ht": null,
-      "away_ht": null,
+      "status": "LIVE",
+      "home_goals": 2,
+      "away_goals": 2,
+      "home_ht": 2,
+      "away_ht": 0,
       "analysis": {
         "model_version": "poisson-v2",
         "created_at": "2026-12-30T14:00:29.565Z",
@@ -5906,7 +5147,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -6052,11 +5293,11 @@
       "away_logo": "https://crests.football-data.org/71.png",
       "kickoff_utc": "2026-12-30T19:30:00.000Z",
       "time_confirmed": true,
-      "status": "NS",
-      "home_goals": null,
-      "away_goals": null,
-      "home_ht": null,
-      "away_ht": null,
+      "status": "LIVE",
+      "home_goals": 2,
+      "away_goals": 0,
+      "home_ht": 1,
+      "away_ht": 0,
       "analysis": {
         "model_version": "poisson-v2",
         "created_at": "2026-12-30T14:00:29.565Z",
@@ -6166,7 +5407,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -6312,11 +5553,11 @@
       "away_logo": "https://crests.football-data.org/bournemouth.png",
       "kickoff_utc": "2026-12-30T19:30:00.000Z",
       "time_confirmed": true,
-      "status": "NS",
-      "home_goals": null,
-      "away_goals": null,
-      "home_ht": null,
-      "away_ht": null,
+      "status": "LIVE",
+      "home_goals": 0,
+      "away_goals": 0,
+      "home_ht": 0,
+      "away_ht": 0,
       "analysis": {
         "model_version": "poisson-v2",
         "created_at": "2026-12-30T14:00:29.565Z",
@@ -6426,7 +5667,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -6572,9 +5813,9 @@
       "away_logo": "https://crests.football-data.org/64.png",
       "kickoff_utc": "2026-12-30T20:15:00.000Z",
       "time_confirmed": true,
-      "status": "NS",
-      "home_goals": null,
-      "away_goals": null,
+      "status": "LIVE",
+      "home_goals": 2,
+      "away_goals": 0,
       "home_ht": null,
       "away_ht": null,
       "analysis": {
@@ -6686,7 +5927,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -6832,11 +6073,11 @@
       "away_logo": "https://crests.football-data.org/61.png",
       "kickoff_utc": "2026-12-30T20:15:00.000Z",
       "time_confirmed": true,
-      "status": "NS",
-      "home_goals": null,
-      "away_goals": null,
-      "home_ht": null,
-      "away_ht": null,
+      "status": "LIVE",
+      "home_goals": 0,
+      "away_goals": 1,
+      "home_ht": 0,
+      "away_ht": 1,
       "analysis": {
         "model_version": "poisson-v2",
         "created_at": "2026-12-30T14:00:29.565Z",
@@ -6946,7 +6187,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -7071,11 +6312,11 @@
       "away_logo": "https://crests.football-data.org/7822.png",
       "kickoff_utc": "2026-12-30T20:15:00.000Z",
       "time_confirmed": true,
-      "status": "NS",
-      "home_goals": null,
-      "away_goals": null,
-      "home_ht": null,
-      "away_ht": null,
+      "status": "LIVE",
+      "home_goals": 1,
+      "away_goals": 0,
+      "home_ht": 1,
+      "away_ht": 0,
       "analysis": {
         "model_version": "poisson-v2",
         "created_at": "2026-12-30T14:00:29.565Z",
@@ -7185,7 +6426,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -7338,7 +6579,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -7452,7 +6693,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -7595,7 +6836,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -7709,7 +6950,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -7862,7 +7103,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -7976,7 +7217,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -8119,7 +7360,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -8233,7 +7474,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -8386,7 +7627,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -8500,7 +7741,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -8653,7 +7894,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -8767,7 +8008,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -8920,7 +8161,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -9034,7 +8275,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -9187,7 +8428,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -9301,7 +8542,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -9444,7 +8685,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -9558,7 +8799,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -9711,7 +8952,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -9825,7 +9066,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -9968,7 +9209,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -10082,7 +9323,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -10225,7 +9466,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -10339,7 +9580,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -10482,7 +9723,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -10589,7 +9830,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -10742,7 +9983,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -10849,7 +10090,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -11002,7 +10243,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -11109,7 +10350,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -11262,7 +10503,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -11369,7 +10610,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -11522,7 +10763,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -11629,7 +10870,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -11761,7 +11002,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -11868,7 +11109,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -12021,7 +11262,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -12128,7 +11369,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -12281,7 +11522,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -12388,7 +11629,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -12520,7 +11761,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -12627,7 +11868,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -12759,7 +12000,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -12866,7 +12107,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -12998,7 +12239,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -13105,7 +12346,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -13258,7 +12499,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -13365,7 +12606,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -13518,7 +12759,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -13625,7 +12866,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -13778,7 +13019,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -13885,7 +13126,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -14017,7 +13258,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -14124,7 +13365,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -14277,7 +13518,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -14384,7 +13625,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -14537,7 +13778,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -14644,7 +13885,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -14776,7 +14017,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -14883,7 +14124,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -15036,7 +14277,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -15143,7 +14384,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -15275,7 +14516,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -15382,7 +14623,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -15535,7 +14776,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -15642,7 +14883,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -15795,7 +15036,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -15902,7 +15143,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -16055,7 +15296,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -16162,7 +15403,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -16315,7 +15556,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -16422,7 +15663,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -16575,7 +15816,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -16682,7 +15923,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -16835,7 +16076,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -16942,7 +16183,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -17095,7 +16336,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -17202,7 +16443,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -17355,7 +16596,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -17462,7 +16703,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -17615,7 +16856,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -17722,7 +16963,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -17854,7 +17095,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -17961,7 +17202,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -18114,7 +17355,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -18221,7 +17462,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -18353,7 +17594,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -18460,7 +17701,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -18613,7 +17854,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -18720,7 +17961,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -18873,7 +18114,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -18980,7 +18221,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -19133,7 +18374,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -19240,7 +18481,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -19393,7 +18634,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -19500,7 +18741,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -19632,7 +18873,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -19739,7 +18980,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -19871,7 +19112,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -19978,7 +19219,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -20131,7 +19372,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -20238,7 +19479,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -20391,7 +19632,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -20498,7 +19739,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -20630,7 +19871,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -20737,7 +19978,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -20890,7 +20131,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -20997,7 +20238,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -21150,7 +20391,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -21257,7 +20498,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -21389,7 +20630,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -21496,7 +20737,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -21628,7 +20869,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -21735,7 +20976,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -21867,7 +21108,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -21981,7 +21222,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -22134,7 +21375,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -22248,7 +21489,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -22401,7 +21642,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -22515,7 +21756,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -22658,7 +21899,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -22772,7 +22013,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -22925,7 +22166,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -23032,7 +22273,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -23185,7 +22426,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -23299,7 +22540,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -23452,7 +22693,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -23559,7 +22800,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -23712,7 +22953,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -23819,7 +23060,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -23951,7 +23192,7 @@
       "away_ht": null,
       "analysis": {
         "model_version": "poisson-v2",
-        "created_at": "2026-12-30T14:00:29.565Z",
+        "created_at": "2026-12-30T21:10:38.252Z",
         "result": {
           "ok": true,
           "model": "poisson-v2",
@@ -24058,7 +23299,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -24185,6 +23426,1584 @@
             "al": "https://crests.football-data.org/5890.png",
             "side": "a",
             "date": "2025-10-04T13:00:00Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "558466",
+      "competition_id": "SA",
+      "competitions": {
+        "name": "Serie A",
+        "country": "Itália"
+      },
+      "home_team_id": 102,
+      "away_team_id": 7397,
+      "home_team": "Atalanta BC",
+      "away_team": "Como 1907",
+      "home_logo": "https://crests.football-data.org/102.png",
+      "away_logo": "https://crests.football-data.org/7397.png",
+      "kickoff_utc": "2027-01-06T17:00:00.000Z",
+      "time_confirmed": true,
+      "status": "NS",
+      "home_goals": null,
+      "away_goals": null,
+      "home_ht": null,
+      "away_ht": null,
+      "analysis": {
+        "model_version": "poisson-v2",
+        "created_at": "2026-12-30T21:10:38.252Z",
+        "result": {
+          "ok": true,
+          "model": "poisson-v2",
+          "lambda": {
+            "home": 1.1952,
+            "away": 1.803
+          },
+          "result": {
+            "home": 0.2526,
+            "draw": 0.2312,
+            "away": 0.5162
+          },
+          "totals": {
+            "over_0_5": 0.9501,
+            "over_1_5": 0.8006,
+            "over_2_5": 0.5764,
+            "over_3_5": 0.3523,
+            "under_1_5": 0.1994,
+            "under_2_5": 0.4236,
+            "under_3_5": 0.6477
+          },
+          "btts": {
+            "yes": 0.5824,
+            "no": 0.4176
+          },
+          "halftime": {
+            "home": 0.2242,
+            "draw": 0.3856,
+            "away": 0.3902
+          },
+          "teamGoals": {
+            "home": {
+              "0": 0.3027,
+              "1": 0.3617,
+              "2": 0.2162,
+              "3+": 0.1195
+            },
+            "away": {
+              "0": 0.1648,
+              "1": 0.2971,
+              "2": 0.2679,
+              "3+": 0.2702
+            }
+          },
+          "exactScores": [
+            {
+              "score": "1-1",
+              "p": 0.1075
+            },
+            {
+              "score": "1-2",
+              "p": 0.0969
+            },
+            {
+              "score": "0-1",
+              "p": 0.0899
+            },
+            {
+              "score": "0-2",
+              "p": 0.0811
+            },
+            {
+              "score": "2-1",
+              "p": 0.0642
+            }
+          ],
+          "productiveHalf": {
+            "first": 0.3142,
+            "draw": 0.2401,
+            "second": 0.4456
+          },
+          "bothHalves": {
+            "home": {
+              "yes": 0.2004,
+              "no": 0.7996
+            },
+            "away": {
+              "yes": 0.3496,
+              "no": 0.6504
+            }
+          },
+          "reach": {
+            "ge3": 0.5764,
+            "ge4": 0.3523,
+            "ge5": 0.1844,
+            "ge6": 0.0837
+          },
+          "min10": {
+            "home": 0.0951,
+            "draw": 0.757,
+            "away": 0.1479
+          },
+          "firstToScore": {
+            "home": 0.3788,
+            "away": 0.5714,
+            "none": 0.0499
+          },
+          "quality": {
+            "homeMatches": 12,
+            "awayMatches": 12,
+            "level": "boa"
+          },
+          "h2h": null
+        }
+      },
+      "analysis_note": null,
+      "updated_at": "2026-12-30T21:10:38.252Z",
+      "source": "football-data.org",
+      "recent": {
+        "home": [
+          {
+            "h": "Atalanta",
+            "a": "Napoli",
+            "hg": 2,
+            "ag": 2,
+            "hl": "https://crests.football-data.org/102.png",
+            "al": "https://crests.football-data.org/113.png",
+            "side": "h",
+            "date": "2026-12-20T19:45:00Z"
+          },
+          {
+            "h": "Atalanta",
+            "a": "Genoa",
+            "hg": 3,
+            "ag": 0,
+            "hl": "https://crests.football-data.org/102.png",
+            "al": "https://crests.football-data.org/107.png",
+            "side": "h",
+            "date": "2026-12-14T17:30:00Z"
+          },
+          {
+            "h": "Lazio",
+            "a": "Atalanta",
+            "hg": 2,
+            "ag": 2,
+            "hl": "https://crests.football-data.org/110.png",
+            "al": "https://crests.football-data.org/102.png",
+            "side": "a",
+            "date": "2026-12-06T14:00:00Z"
+          },
+          {
+            "h": "Lecce",
+            "a": "Atalanta",
+            "hg": 1,
+            "ag": 2,
+            "hl": "https://crests.football-data.org/5890.png",
+            "al": "https://crests.football-data.org/102.png",
+            "side": "a",
+            "date": "2026-11-30T17:30:00Z"
+          },
+          {
+            "h": "Atalanta",
+            "a": "Inter",
+            "hg": 4,
+            "ag": 4,
+            "hl": "https://crests.football-data.org/102.png",
+            "al": "https://crests.football-data.org/108.png",
+            "side": "h",
+            "date": "2026-11-22T19:45:00Z"
+          }
+        ],
+        "away": [
+          {
+            "h": "Milan",
+            "a": "Como 1907",
+            "hg": 1,
+            "ag": 1,
+            "hl": "https://crests.football-data.org/98.png",
+            "al": "https://crests.football-data.org/7397.png",
+            "side": "a",
+            "date": "2026-12-19T17:00:00Z"
+          },
+          {
+            "h": "Como 1907",
+            "a": "Bologna",
+            "hg": 2,
+            "ag": 1,
+            "hl": "https://crests.football-data.org/7397.png",
+            "al": "https://crests.football-data.org/103.png",
+            "side": "h",
+            "date": "2026-12-12T19:45:00Z"
+          },
+          {
+            "h": "Monza",
+            "a": "Como 1907",
+            "hg": 2,
+            "ag": 0,
+            "hl": "https://crests.football-data.org/5911.png",
+            "al": "https://crests.football-data.org/7397.png",
+            "side": "a",
+            "date": "2026-12-05T14:00:00Z"
+          },
+          {
+            "h": "Como 1907",
+            "a": "Juventus",
+            "hg": 3,
+            "ag": 0,
+            "hl": "https://crests.football-data.org/7397.png",
+            "al": "https://crests.football-data.org/109.png",
+            "side": "h",
+            "date": "2026-11-29T19:45:00Z"
+          },
+          {
+            "h": "Como 1907",
+            "a": "Cagliari",
+            "hg": 2,
+            "ag": 0,
+            "hl": "https://crests.football-data.org/7397.png",
+            "al": "https://crests.football-data.org/104.png",
+            "side": "h",
+            "date": "2026-11-21T14:00:00Z"
+          }
+        ],
+        "h2h": [
+          {
+            "h": "Como 1907",
+            "a": "Atalanta",
+            "hg": 0,
+            "ag": 0,
+            "hl": "https://crests.football-data.org/7397.png",
+            "al": "https://crests.football-data.org/102.png",
+            "side": "a",
+            "date": "2026-02-01T14:00:00Z"
+          },
+          {
+            "h": "Atalanta",
+            "a": "Como 1907",
+            "hg": 1,
+            "ag": 1,
+            "hl": "https://crests.football-data.org/102.png",
+            "al": "https://crests.football-data.org/7397.png",
+            "side": "h",
+            "date": "2025-10-04T18:45:00Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "560737",
+      "competition_id": "PL",
+      "competitions": {
+        "name": "Premier League",
+        "country": "Inglaterra"
+      },
+      "home_team_id": 63,
+      "away_team_id": 73,
+      "home_team": "Fulham FC",
+      "away_team": "Tottenham Hotspur FC",
+      "home_logo": "https://crests.football-data.org/63.png",
+      "away_logo": "https://crests.football-data.org/73.png",
+      "kickoff_utc": "2027-01-06T19:30:00.000Z",
+      "time_confirmed": true,
+      "status": "NS",
+      "home_goals": null,
+      "away_goals": null,
+      "home_ht": null,
+      "away_ht": null,
+      "analysis": {
+        "model_version": "poisson-v2",
+        "created_at": "2026-12-30T21:10:38.252Z",
+        "result": {
+          "ok": true,
+          "model": "poisson-v2",
+          "lambda": {
+            "home": 0.7809,
+            "away": 1.5184
+          },
+          "result": {
+            "home": 0.1925,
+            "draw": 0.2596,
+            "away": 0.548
+          },
+          "totals": {
+            "over_0_5": 0.8997,
+            "over_1_5": 0.669,
+            "over_2_5": 0.4038,
+            "over_3_5": 0.2005,
+            "under_1_5": 0.331,
+            "under_2_5": 0.5962,
+            "under_3_5": 0.7995
+          },
+          "btts": {
+            "yes": 0.4233,
+            "no": 0.5767
+          },
+          "halftime": {
+            "home": 0.1672,
+            "draw": 0.4459,
+            "away": 0.3869
+          },
+          "teamGoals": {
+            "home": {
+              "0": 0.458,
+              "1": 0.3576,
+              "2": 0.1396,
+              "3+": 0.0447
+            },
+            "away": {
+              "0": 0.2191,
+              "1": 0.3326,
+              "2": 0.2525,
+              "3+": 0.1958
+            }
+          },
+          "exactScores": [
+            {
+              "score": "0-1",
+              "p": 0.1523
+            },
+            {
+              "score": "1-1",
+              "p": 0.119
+            },
+            {
+              "score": "0-2",
+              "p": 0.1157
+            },
+            {
+              "score": "0-0",
+              "p": 0.1003
+            },
+            {
+              "score": "1-2",
+              "p": 0.0903
+            }
+          ],
+          "productiveHalf": {
+            "first": 0.3027,
+            "draw": 0.2813,
+            "second": 0.416
+          },
+          "bothHalves": {
+            "home": {
+              "yes": 0.1035,
+              "no": 0.8965
+            },
+            "away": {
+              "yes": 0.2803,
+              "no": 0.7197
+            }
+          },
+          "reach": {
+            "ge3": 0.4038,
+            "ge4": 0.2005,
+            "ge5": 0.0837,
+            "ge6": 0.0299
+          },
+          "min10": {
+            "home": 0.0649,
+            "draw": 0.804,
+            "away": 0.131
+          },
+          "firstToScore": {
+            "home": 0.3055,
+            "away": 0.5941,
+            "none": 0.1003
+          },
+          "quality": {
+            "homeMatches": 12,
+            "awayMatches": 12,
+            "level": "boa"
+          },
+          "h2h": {
+            "games": 1,
+            "homeWins": 0,
+            "draws": 1,
+            "awayWins": 0,
+            "homeGoals": 1,
+            "awayGoals": 1
+          }
+        }
+      },
+      "analysis_note": null,
+      "updated_at": "2026-12-30T21:10:38.252Z",
+      "source": "football-data.org",
+      "recent": {
+        "home": [
+          {
+            "h": "Fulham",
+            "a": "Brighton Hove",
+            "hg": 0,
+            "ag": 4,
+            "hl": "https://crests.football-data.org/63.png",
+            "al": "https://crests.football-data.org/397.png",
+            "side": "h",
+            "date": "2026-12-26T15:00:00Z"
+          },
+          {
+            "h": "Leeds United",
+            "a": "Fulham",
+            "hg": 3,
+            "ag": 0,
+            "hl": "https://crests.football-data.org/341.png",
+            "al": "https://crests.football-data.org/63.png",
+            "side": "a",
+            "date": "2026-12-19T15:00:00Z"
+          },
+          {
+            "h": "Fulham",
+            "a": "Brentford",
+            "hg": 0,
+            "ag": 2,
+            "hl": "https://crests.football-data.org/63.png",
+            "al": "https://crests.football-data.org/402.png",
+            "side": "h",
+            "date": "2026-12-12T15:00:00Z"
+          },
+          {
+            "h": "Everton",
+            "a": "Fulham",
+            "hg": 2,
+            "ag": 2,
+            "hl": "https://crests.football-data.org/62.png",
+            "al": "https://crests.football-data.org/63.png",
+            "side": "a",
+            "date": "2026-12-06T14:00:00Z"
+          },
+          {
+            "h": "Tottenham",
+            "a": "Fulham",
+            "hg": 1,
+            "ag": 1,
+            "hl": "https://crests.football-data.org/73.png",
+            "al": "https://crests.football-data.org/63.png",
+            "side": "a",
+            "date": "2026-12-03T20:00:00Z"
+          }
+        ],
+        "away": [
+          {
+            "h": "Tottenham",
+            "a": "Brighton Hove",
+            "hg": 1,
+            "ag": 1,
+            "hl": "https://crests.football-data.org/73.png",
+            "al": "https://crests.football-data.org/397.png",
+            "side": "h",
+            "date": "2026-12-29T19:30:00Z"
+          },
+          {
+            "h": "Tottenham",
+            "a": "Bournemouth",
+            "hg": 1,
+            "ag": 0,
+            "hl": "https://crests.football-data.org/73.png",
+            "al": "https://crests.football-data.org/bournemouth.png",
+            "side": "h",
+            "date": "2026-12-26T15:00:00Z"
+          },
+          {
+            "h": "Liverpool",
+            "a": "Tottenham",
+            "hg": 2,
+            "ag": 1,
+            "hl": "https://crests.football-data.org/64.png",
+            "al": "https://crests.football-data.org/73.png",
+            "side": "a",
+            "date": "2026-12-19T17:30:00Z"
+          },
+          {
+            "h": "Hull City",
+            "a": "Tottenham",
+            "hg": 2,
+            "ag": 0,
+            "hl": "https://crests.football-data.org/322.png",
+            "al": "https://crests.football-data.org/73.png",
+            "side": "a",
+            "date": "2026-12-14T20:00:00Z"
+          },
+          {
+            "h": "Tottenham",
+            "a": "Arsenal",
+            "hg": 1,
+            "ag": 1,
+            "hl": "https://crests.football-data.org/73.png",
+            "al": "https://crests.football-data.org/57.png",
+            "side": "h",
+            "date": "2026-12-06T16:30:00Z"
+          }
+        ],
+        "h2h": [
+          {
+            "h": "Tottenham",
+            "a": "Fulham",
+            "hg": 1,
+            "ag": 1,
+            "hl": "https://crests.football-data.org/73.png",
+            "al": "https://crests.football-data.org/63.png",
+            "side": "a",
+            "date": "2026-12-03T20:00:00Z"
+          },
+          {
+            "h": "Fulham",
+            "a": "Tottenham",
+            "hg": 2,
+            "ag": 1,
+            "hl": "https://crests.football-data.org/63.png",
+            "al": "https://crests.football-data.org/73.png",
+            "side": "h",
+            "date": "2026-03-01T14:00:00Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "560740",
+      "competition_id": "PL",
+      "competitions": {
+        "name": "Premier League",
+        "country": "Inglaterra"
+      },
+      "home_team_id": 354,
+      "away_team_id": 61,
+      "home_team": "Crystal Palace FC",
+      "away_team": "Chelsea FC",
+      "home_logo": "https://crests.football-data.org/354.png",
+      "away_logo": "https://crests.football-data.org/61.png",
+      "kickoff_utc": "2027-01-06T19:30:00.000Z",
+      "time_confirmed": true,
+      "status": "NS",
+      "home_goals": null,
+      "away_goals": null,
+      "home_ht": null,
+      "away_ht": null,
+      "analysis": {
+        "model_version": "poisson-v2",
+        "created_at": "2026-12-30T21:10:38.252Z",
+        "result": {
+          "ok": true,
+          "model": "poisson-v2",
+          "lambda": {
+            "home": 1.5235,
+            "away": 2.1487
+          },
+          "result": {
+            "home": 0.2726,
+            "draw": 0.2073,
+            "away": 0.5201
+          },
+          "totals": {
+            "over_0_5": 0.9746,
+            "over_1_5": 0.8812,
+            "over_2_5": 0.7098,
+            "over_3_5": 0.5,
+            "under_1_5": 0.1188,
+            "under_2_5": 0.2902,
+            "under_3_5": 0.5
+          },
+          "btts": {
+            "yes": 0.6908,
+            "no": 0.3092
+          },
+          "halftime": {
+            "home": 0.2502,
+            "draw": 0.3412,
+            "away": 0.4086
+          },
+          "teamGoals": {
+            "home": {
+              "0": 0.2179,
+              "1": 0.332,
+              "2": 0.2529,
+              "3+": 0.1971
+            },
+            "away": {
+              "0": 0.1166,
+              "1": 0.2506,
+              "2": 0.2692,
+              "3+": 0.3635
+            }
+          },
+          "exactScores": [
+            {
+              "score": "1-2",
+              "p": 0.0894
+            },
+            {
+              "score": "1-1",
+              "p": 0.0832
+            },
+            {
+              "score": "2-2",
+              "p": 0.0681
+            },
+            {
+              "score": "1-3",
+              "p": 0.064
+            },
+            {
+              "score": "2-1",
+              "p": 0.0634
+            }
+          ],
+          "productiveHalf": {
+            "first": 0.3199,
+            "draw": 0.2136,
+            "second": 0.4665
+          },
+          "bothHalves": {
+            "home": {
+              "yes": 0.2815,
+              "no": 0.7185
+            },
+            "away": {
+              "yes": 0.4296,
+              "no": 0.5704
+            }
+          },
+          "reach": {
+            "ge3": 0.7098,
+            "ge4": 0.5,
+            "ge5": 0.3074,
+            "ge6": 0.1659
+          },
+          "min10": {
+            "home": 0.1158,
+            "draw": 0.7155,
+            "away": 0.1687
+          },
+          "firstToScore": {
+            "home": 0.4043,
+            "away": 0.5702,
+            "none": 0.0254
+          },
+          "quality": {
+            "homeMatches": 12,
+            "awayMatches": 12,
+            "level": "boa"
+          },
+          "h2h": {
+            "games": 1,
+            "homeWins": 0,
+            "draws": 0,
+            "awayWins": 1,
+            "homeGoals": 1,
+            "awayGoals": 2
+          }
+        }
+      },
+      "analysis_note": null,
+      "updated_at": "2026-12-30T21:10:38.252Z",
+      "source": "football-data.org",
+      "recent": {
+        "home": [
+          {
+            "h": "Crystal Palace",
+            "a": "Arsenal",
+            "hg": 1,
+            "ag": 1,
+            "hl": "https://crests.football-data.org/354.png",
+            "al": "https://crests.football-data.org/57.png",
+            "side": "h",
+            "date": "2026-12-27T19:00:00Z"
+          },
+          {
+            "h": "Sunderland",
+            "a": "Crystal Palace",
+            "hg": 2,
+            "ag": 2,
+            "hl": "https://crests.football-data.org/71.png",
+            "al": "https://crests.football-data.org/354.png",
+            "side": "a",
+            "date": "2026-12-20T14:00:00Z"
+          },
+          {
+            "h": "Crystal Palace",
+            "a": "Man United",
+            "hg": 2,
+            "ag": 1,
+            "hl": "https://crests.football-data.org/354.png",
+            "al": "https://crests.football-data.org/66.png",
+            "side": "h",
+            "date": "2026-12-13T19:00:00Z"
+          },
+          {
+            "h": "Aston Villa",
+            "a": "Crystal Palace",
+            "hg": 3,
+            "ag": 3,
+            "hl": "https://crests.football-data.org/58.png",
+            "al": "https://crests.football-data.org/354.png",
+            "side": "a",
+            "date": "2026-12-05T15:00:00Z"
+          },
+          {
+            "h": "Chelsea",
+            "a": "Crystal Palace",
+            "hg": 2,
+            "ag": 1,
+            "hl": "https://crests.football-data.org/61.png",
+            "al": "https://crests.football-data.org/354.png",
+            "side": "a",
+            "date": "2026-12-02T19:30:00Z"
+          }
+        ],
+        "away": [
+          {
+            "h": "Coventry City",
+            "a": "Chelsea",
+            "hg": 1,
+            "ag": 3,
+            "hl": "https://crests.football-data.org/1076.png",
+            "al": "https://crests.football-data.org/61.png",
+            "side": "a",
+            "date": "2026-12-27T14:00:00Z"
+          },
+          {
+            "h": "Chelsea",
+            "a": "Aston Villa",
+            "hg": 0,
+            "ag": 2,
+            "hl": "https://crests.football-data.org/61.png",
+            "al": "https://crests.football-data.org/58.png",
+            "side": "h",
+            "date": "2026-12-21T20:00:00Z"
+          },
+          {
+            "h": "Man City",
+            "a": "Chelsea",
+            "hg": 3,
+            "ag": 3,
+            "hl": "https://crests.football-data.org/65.png",
+            "al": "https://crests.football-data.org/61.png",
+            "side": "a",
+            "date": "2026-12-12T17:30:00Z"
+          },
+          {
+            "h": "Chelsea",
+            "a": "Liverpool",
+            "hg": 3,
+            "ag": 0,
+            "hl": "https://crests.football-data.org/61.png",
+            "al": "https://crests.football-data.org/64.png",
+            "side": "h",
+            "date": "2026-12-05T12:30:00Z"
+          },
+          {
+            "h": "Chelsea",
+            "a": "Crystal Palace",
+            "hg": 2,
+            "ag": 1,
+            "hl": "https://crests.football-data.org/61.png",
+            "al": "https://crests.football-data.org/354.png",
+            "side": "h",
+            "date": "2026-12-02T19:30:00Z"
+          }
+        ],
+        "h2h": [
+          {
+            "h": "Chelsea",
+            "a": "Crystal Palace",
+            "hg": 2,
+            "ag": 1,
+            "hl": "https://crests.football-data.org/61.png",
+            "al": "https://crests.football-data.org/354.png",
+            "side": "a",
+            "date": "2026-12-02T19:30:00Z"
+          },
+          {
+            "h": "Crystal Palace",
+            "a": "Chelsea",
+            "hg": 1,
+            "ag": 3,
+            "hl": "https://crests.football-data.org/354.png",
+            "al": "https://crests.football-data.org/61.png",
+            "side": "h",
+            "date": "2026-01-25T14:00:00Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "560741",
+      "competition_id": "PL",
+      "competitions": {
+        "name": "Premier League",
+        "country": "Inglaterra"
+      },
+      "home_team_id": 349,
+      "away_team_id": 1076,
+      "home_team": "Ipswich Town FC",
+      "away_team": "Coventry City FC",
+      "home_logo": "https://crests.football-data.org/349.png",
+      "away_logo": "https://crests.football-data.org/1076.png",
+      "kickoff_utc": "2027-01-06T19:30:00.000Z",
+      "time_confirmed": true,
+      "status": "NS",
+      "home_goals": null,
+      "away_goals": null,
+      "home_ht": null,
+      "away_ht": null,
+      "analysis": {
+        "model_version": "poisson-v2",
+        "created_at": "2026-12-30T21:10:38.252Z",
+        "result": {
+          "ok": true,
+          "model": "poisson-v2",
+          "lambda": {
+            "home": 1.8032,
+            "away": 1.8367
+          },
+          "result": {
+            "home": 0.3843,
+            "draw": 0.218,
+            "away": 0.3978
+          },
+          "totals": {
+            "over_0_5": 0.9737,
+            "over_1_5": 0.8782,
+            "over_2_5": 0.7042,
+            "over_3_5": 0.4932,
+            "under_1_5": 0.1218,
+            "under_2_5": 0.2958,
+            "under_3_5": 0.5068
+          },
+          "btts": {
+            "yes": 0.7021,
+            "no": 0.2979
+          },
+          "halftime": {
+            "home": 0.3216,
+            "draw": 0.3483,
+            "away": 0.3301
+          },
+          "teamGoals": {
+            "home": {
+              "0": 0.1648,
+              "1": 0.2971,
+              "2": 0.2679,
+              "3+": 0.2702
+            },
+            "away": {
+              "0": 0.1593,
+              "1": 0.2927,
+              "2": 0.2688,
+              "3+": 0.2792
+            }
+          },
+          "exactScores": [
+            {
+              "score": "1-1",
+              "p": 0.087
+            },
+            {
+              "score": "1-2",
+              "p": 0.0799
+            },
+            {
+              "score": "2-1",
+              "p": 0.0784
+            },
+            {
+              "score": "2-2",
+              "p": 0.072
+            },
+            {
+              "score": "1-3",
+              "p": 0.0489
+            }
+          ],
+          "productiveHalf": {
+            "first": 0.3197,
+            "draw": 0.2147,
+            "second": 0.4657
+          },
+          "bothHalves": {
+            "home": {
+              "yes": 0.3496,
+              "no": 0.6504
+            },
+            "away": {
+              "yes": 0.3576,
+              "no": 0.6424
+            }
+          },
+          "reach": {
+            "ge3": 0.7042,
+            "ge4": 0.4932,
+            "ge5": 0.3012,
+            "ge6": 0.1614
+          },
+          "min10": {
+            "home": 0.1395,
+            "draw": 0.7181,
+            "away": 0.1424
+          },
+          "firstToScore": {
+            "home": 0.4824,
+            "away": 0.4914,
+            "none": 0.0263
+          },
+          "quality": {
+            "homeMatches": 12,
+            "awayMatches": 12,
+            "level": "boa"
+          },
+          "h2h": {
+            "games": 1,
+            "homeWins": 0,
+            "draws": 0,
+            "awayWins": 1,
+            "homeGoals": 0,
+            "awayGoals": 2
+          }
+        }
+      },
+      "analysis_note": null,
+      "updated_at": "2026-12-30T21:10:38.252Z",
+      "source": "football-data.org",
+      "recent": {
+        "home": [
+          {
+            "h": "Ipswich Town",
+            "a": "Brentford",
+            "hg": 0,
+            "ag": 0,
+            "hl": "https://crests.football-data.org/349.png",
+            "al": "https://crests.football-data.org/402.png",
+            "side": "h",
+            "date": "2026-12-26T15:00:00Z"
+          },
+          {
+            "h": "Brighton Hove",
+            "a": "Ipswich Town",
+            "hg": 4,
+            "ag": 0,
+            "hl": "https://crests.football-data.org/397.png",
+            "al": "https://crests.football-data.org/349.png",
+            "side": "a",
+            "date": "2026-12-20T14:00:00Z"
+          },
+          {
+            "h": "Ipswich Town",
+            "a": "Newcastle",
+            "hg": 0,
+            "ag": 3,
+            "hl": "https://crests.football-data.org/349.png",
+            "al": "https://crests.football-data.org/67.png",
+            "side": "h",
+            "date": "2026-12-12T15:00:00Z"
+          },
+          {
+            "h": "Leeds United",
+            "a": "Ipswich Town",
+            "hg": 2,
+            "ag": 1,
+            "hl": "https://crests.football-data.org/341.png",
+            "al": "https://crests.football-data.org/349.png",
+            "side": "a",
+            "date": "2026-12-05T15:00:00Z"
+          },
+          {
+            "h": "Coventry City",
+            "a": "Ipswich Town",
+            "hg": 2,
+            "ag": 0,
+            "hl": "https://crests.football-data.org/1076.png",
+            "al": "https://crests.football-data.org/349.png",
+            "side": "a",
+            "date": "2026-12-01T20:00:00Z"
+          }
+        ],
+        "away": [
+          {
+            "h": "Coventry City",
+            "a": "Chelsea",
+            "hg": 1,
+            "ag": 3,
+            "hl": "https://crests.football-data.org/1076.png",
+            "al": "https://crests.football-data.org/61.png",
+            "side": "h",
+            "date": "2026-12-27T14:00:00Z"
+          },
+          {
+            "h": "Bournemouth",
+            "a": "Coventry City",
+            "hg": 1,
+            "ag": 1,
+            "hl": "https://crests.football-data.org/bournemouth.png",
+            "al": "https://crests.football-data.org/1076.png",
+            "side": "a",
+            "date": "2026-12-19T15:00:00Z"
+          },
+          {
+            "h": "Coventry City",
+            "a": "Aston Villa",
+            "hg": 0,
+            "ag": 6,
+            "hl": "https://crests.football-data.org/1076.png",
+            "al": "https://crests.football-data.org/58.png",
+            "side": "h",
+            "date": "2026-12-13T16:30:00Z"
+          },
+          {
+            "h": "Man United",
+            "a": "Coventry City",
+            "hg": 3,
+            "ag": 1,
+            "hl": "https://crests.football-data.org/66.png",
+            "al": "https://crests.football-data.org/1076.png",
+            "side": "a",
+            "date": "2026-12-05T16:35:00Z"
+          },
+          {
+            "h": "Coventry City",
+            "a": "Ipswich Town",
+            "hg": 2,
+            "ag": 0,
+            "hl": "https://crests.football-data.org/1076.png",
+            "al": "https://crests.football-data.org/349.png",
+            "side": "h",
+            "date": "2026-12-01T20:00:00Z"
+          }
+        ],
+        "h2h": [
+          {
+            "h": "Coventry City",
+            "a": "Ipswich Town",
+            "hg": 2,
+            "ag": 0,
+            "hl": "https://crests.football-data.org/1076.png",
+            "al": "https://crests.football-data.org/349.png",
+            "side": "a",
+            "date": "2026-12-01T20:00:00Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "558467",
+      "competition_id": "SA",
+      "competitions": {
+        "name": "Serie A",
+        "country": "Itália"
+      },
+      "home_team_id": 110,
+      "away_team_id": 108,
+      "home_team": "SS Lazio",
+      "away_team": "FC Internazionale Milano",
+      "home_logo": "https://crests.football-data.org/110.png",
+      "away_logo": "https://crests.football-data.org/108.png",
+      "kickoff_utc": "2027-01-06T19:45:00.000Z",
+      "time_confirmed": true,
+      "status": "NS",
+      "home_goals": null,
+      "away_goals": null,
+      "home_ht": null,
+      "away_ht": null,
+      "analysis": {
+        "model_version": "poisson-v2",
+        "created_at": "2026-12-30T21:10:38.252Z",
+        "result": {
+          "ok": true,
+          "model": "poisson-v2",
+          "lambda": {
+            "home": 2.0897,
+            "away": 1.3735
+          },
+          "result": {
+            "home": 0.5397,
+            "draw": 0.2105,
+            "away": 0.2498
+          },
+          "totals": {
+            "over_0_5": 0.9687,
+            "over_1_5": 0.8602,
+            "over_2_5": 0.6723,
+            "over_3_5": 0.4554,
+            "under_1_5": 0.1398,
+            "under_2_5": 0.3277,
+            "under_3_5": 0.5446
+          },
+          "btts": {
+            "yes": 0.6544,
+            "no": 0.3456
+          },
+          "halftime": {
+            "home": 0.4167,
+            "draw": 0.3518,
+            "away": 0.2315
+          },
+          "teamGoals": {
+            "home": {
+              "0": 0.1237,
+              "1": 0.2585,
+              "2": 0.2701,
+              "3+": 0.3476
+            },
+            "away": {
+              "0": 0.2532,
+              "1": 0.3478,
+              "2": 0.2389,
+              "3+": 0.1601
+            }
+          },
+          "exactScores": [
+            {
+              "score": "2-1",
+              "p": 0.094
+            },
+            {
+              "score": "1-1",
+              "p": 0.0899
+            },
+            {
+              "score": "2-0",
+              "p": 0.0684
+            },
+            {
+              "score": "1-0",
+              "p": 0.0655
+            },
+            {
+              "score": "3-1",
+              "p": 0.0654
+            }
+          ],
+          "productiveHalf": {
+            "first": 0.3185,
+            "draw": 0.2209,
+            "second": 0.4606
+          },
+          "bothHalves": {
+            "home": {
+              "yes": 0.4164,
+              "no": 0.5836
+            },
+            "away": {
+              "yes": 0.2444,
+              "no": 0.7556
+            }
+          },
+          "reach": {
+            "ge3": 0.6723,
+            "ge4": 0.4554,
+            "ge5": 0.2676,
+            "ge6": 0.1376
+          },
+          "min10": {
+            "home": 0.1667,
+            "draw": 0.7277,
+            "away": 0.1056
+          },
+          "firstToScore": {
+            "home": 0.5845,
+            "away": 0.3842,
+            "none": 0.0313
+          },
+          "quality": {
+            "homeMatches": 12,
+            "awayMatches": 12,
+            "level": "boa"
+          },
+          "h2h": null
+        }
+      },
+      "analysis_note": null,
+      "updated_at": "2026-12-30T21:10:38.252Z",
+      "source": "football-data.org",
+      "recent": {
+        "home": [
+          {
+            "h": "Frosinone",
+            "a": "Lazio",
+            "hg": 2,
+            "ag": 6,
+            "hl": "https://crests.football-data.org/470.png",
+            "al": "https://crests.football-data.org/110.png",
+            "side": "a",
+            "date": "2026-12-18T17:30:00Z"
+          },
+          {
+            "h": "Lazio",
+            "a": "Roma",
+            "hg": 2,
+            "ag": 1,
+            "hl": "https://crests.football-data.org/110.png",
+            "al": "https://crests.football-data.org/100.png",
+            "side": "h",
+            "date": "2026-12-13T11:30:00Z"
+          },
+          {
+            "h": "Lazio",
+            "a": "Atalanta",
+            "hg": 2,
+            "ag": 2,
+            "hl": "https://crests.football-data.org/110.png",
+            "al": "https://crests.football-data.org/102.png",
+            "side": "h",
+            "date": "2026-12-06T14:00:00Z"
+          },
+          {
+            "h": "Torino",
+            "a": "Lazio",
+            "hg": 1,
+            "ag": 2,
+            "hl": "https://crests.football-data.org/586.png",
+            "al": "https://crests.football-data.org/110.png",
+            "side": "a",
+            "date": "2026-11-28T17:00:00Z"
+          },
+          {
+            "h": "Lazio",
+            "a": "Lecce",
+            "hg": 3,
+            "ag": 0,
+            "hl": "https://crests.football-data.org/110.png",
+            "al": "https://crests.football-data.org/5890.png",
+            "side": "h",
+            "date": "2026-11-21T14:00:00Z"
+          }
+        ],
+        "away": [
+          {
+            "h": "Milan",
+            "a": "Como 1907",
+            "hg": 1,
+            "ag": 1,
+            "hl": "https://crests.football-data.org/98.png",
+            "al": "https://crests.football-data.org/7397.png",
+            "side": "h",
+            "date": "2026-12-19T17:00:00Z"
+          },
+          {
+            "h": "Lecce",
+            "a": "Inter",
+            "hg": 1,
+            "ag": 5,
+            "hl": "https://crests.football-data.org/5890.png",
+            "al": "https://crests.football-data.org/108.png",
+            "side": "a",
+            "date": "2026-12-18T19:45:00Z"
+          },
+          {
+            "h": "Napoli",
+            "a": "Milan",
+            "hg": 1,
+            "ag": 1,
+            "hl": "https://crests.football-data.org/113.png",
+            "al": "https://crests.football-data.org/98.png",
+            "side": "a",
+            "date": "2026-12-13T19:45:00Z"
+          },
+          {
+            "h": "Inter",
+            "a": "Torino",
+            "hg": 3,
+            "ag": 3,
+            "hl": "https://crests.football-data.org/108.png",
+            "al": "https://crests.football-data.org/586.png",
+            "side": "h",
+            "date": "2026-12-13T14:00:00Z"
+          },
+          {
+            "h": "Milan",
+            "a": "Parma",
+            "hg": 1,
+            "ag": 0,
+            "hl": "https://crests.football-data.org/98.png",
+            "al": "https://crests.football-data.org/112.png",
+            "side": "h",
+            "date": "2026-12-06T19:45:00Z"
+          }
+        ],
+        "h2h": [
+          {
+            "h": "Lazio",
+            "a": "Milan",
+            "hg": 2,
+            "ag": 2,
+            "hl": "https://crests.football-data.org/110.png",
+            "al": "https://crests.football-data.org/98.png",
+            "side": "h",
+            "date": "2026-09-12T16:00:00Z"
+          },
+          {
+            "h": "Lazio",
+            "a": "Inter",
+            "hg": 0,
+            "ag": 3,
+            "hl": "https://crests.football-data.org/110.png",
+            "al": "https://crests.football-data.org/108.png",
+            "side": "h",
+            "date": "2026-05-09T16:00:00Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "560733",
+      "competition_id": "PL",
+      "competitions": {
+        "name": "Premier League",
+        "country": "Inglaterra"
+      },
+      "home_team_id": 341,
+      "away_team_id": 65,
+      "home_team": "Leeds United FC",
+      "away_team": "Manchester City FC",
+      "home_logo": "https://crests.football-data.org/341.png",
+      "away_logo": "https://crests.football-data.org/65.png",
+      "kickoff_utc": "2027-01-06T20:15:00.000Z",
+      "time_confirmed": true,
+      "status": "NS",
+      "home_goals": null,
+      "away_goals": null,
+      "home_ht": null,
+      "away_ht": null,
+      "analysis": {
+        "model_version": "poisson-v2",
+        "created_at": "2026-12-30T21:10:38.252Z",
+        "result": {
+          "ok": true,
+          "model": "poisson-v2",
+          "lambda": {
+            "home": 1.6598,
+            "away": 0.9324
+          },
+          "result": {
+            "home": 0.5449,
+            "draw": 0.244,
+            "away": 0.2111
+          },
+          "totals": {
+            "over_0_5": 0.9251,
+            "over_1_5": 0.7311,
+            "over_2_5": 0.4796,
+            "over_3_5": 0.2623,
+            "under_1_5": 0.2689,
+            "under_2_5": 0.5204,
+            "under_3_5": 0.7377
+          },
+          "btts": {
+            "yes": 0.4911,
+            "no": 0.5089
+          },
+          "halftime": {
+            "home": 0.3958,
+            "draw": 0.417,
+            "away": 0.1872
+          },
+          "teamGoals": {
+            "home": {
+              "0": 0.1902,
+              "1": 0.3157,
+              "2": 0.262,
+              "3+": 0.2322
+            },
+            "away": {
+              "0": 0.3936,
+              "1": 0.367,
+              "2": 0.1711,
+              "3+": 0.0683
+            }
+          },
+          "exactScores": [
+            {
+              "score": "1-0",
+              "p": 0.1242
+            },
+            {
+              "score": "1-1",
+              "p": 0.1158
+            },
+            {
+              "score": "2-0",
+              "p": 0.1031
+            },
+            {
+              "score": "2-1",
+              "p": 0.0961
+            },
+            {
+              "score": "0-0",
+              "p": 0.0749
+            }
+          ],
+          "productiveHalf": {
+            "first": 0.3085,
+            "draw": 0.2617,
+            "second": 0.4298
+          },
+          "bothHalves": {
+            "home": {
+              "yes": 0.315,
+              "no": 0.685
+            },
+            "away": {
+              "yes": 0.1375,
+              "no": 0.8625
+            }
+          },
+          "reach": {
+            "ge3": 0.4796,
+            "ge4": 0.2623,
+            "ge5": 0.1215,
+            "ge6": 0.0485
+          },
+          "min10": {
+            "home": 0.1404,
+            "draw": 0.7836,
+            "away": 0.076
+          },
+          "firstToScore": {
+            "home": 0.5924,
+            "away": 0.3328,
+            "none": 0.0749
+          },
+          "quality": {
+            "homeMatches": 12,
+            "awayMatches": 12,
+            "level": "boa"
+          },
+          "h2h": {
+            "games": 1,
+            "homeWins": 0,
+            "draws": 0,
+            "awayWins": 1,
+            "homeGoals": 0,
+            "awayGoals": 2
+          }
+        }
+      },
+      "analysis_note": null,
+      "updated_at": "2026-12-30T21:10:38.252Z",
+      "source": "football-data.org",
+      "recent": {
+        "home": [
+          {
+            "h": "Hull City",
+            "a": "Leeds United",
+            "hg": 0,
+            "ag": 5,
+            "hl": "https://crests.football-data.org/322.png",
+            "al": "https://crests.football-data.org/341.png",
+            "side": "a",
+            "date": "2026-12-29T19:30:00Z"
+          },
+          {
+            "h": "Aston Villa",
+            "a": "Leeds United",
+            "hg": 2,
+            "ag": 0,
+            "hl": "https://crests.football-data.org/58.png",
+            "al": "https://crests.football-data.org/341.png",
+            "side": "a",
+            "date": "2026-12-26T12:30:00Z"
+          },
+          {
+            "h": "Leeds United",
+            "a": "Fulham",
+            "hg": 3,
+            "ag": 0,
+            "hl": "https://crests.football-data.org/341.png",
+            "al": "https://crests.football-data.org/63.png",
+            "side": "h",
+            "date": "2026-12-19T15:00:00Z"
+          },
+          {
+            "h": "Liverpool",
+            "a": "Leeds United",
+            "hg": 0,
+            "ag": 0,
+            "hl": "https://crests.football-data.org/64.png",
+            "al": "https://crests.football-data.org/341.png",
+            "side": "a",
+            "date": "2026-12-12T15:00:00Z"
+          },
+          {
+            "h": "Leeds United",
+            "a": "Ipswich Town",
+            "hg": 2,
+            "ag": 1,
+            "hl": "https://crests.football-data.org/341.png",
+            "al": "https://crests.football-data.org/349.png",
+            "side": "h",
+            "date": "2026-12-05T15:00:00Z"
+          }
+        ],
+        "away": [
+          {
+            "h": "Everton",
+            "a": "Man City",
+            "hg": 0,
+            "ag": 0,
+            "hl": "https://crests.football-data.org/62.png",
+            "al": "https://crests.football-data.org/65.png",
+            "side": "a",
+            "date": "2026-12-29T20:15:00Z"
+          },
+          {
+            "h": "Newcastle",
+            "a": "Man City",
+            "hg": 1,
+            "ag": 2,
+            "hl": "https://crests.football-data.org/67.png",
+            "al": "https://crests.football-data.org/65.png",
+            "side": "a",
+            "date": "2026-12-26T20:00:00Z"
+          },
+          {
+            "h": "Man City",
+            "a": "Hull City",
+            "hg": 2,
+            "ag": 1,
+            "hl": "https://crests.football-data.org/65.png",
+            "al": "https://crests.football-data.org/322.png",
+            "side": "h",
+            "date": "2026-12-19T15:00:00Z"
+          },
+          {
+            "h": "Man City",
+            "a": "Chelsea",
+            "hg": 3,
+            "ag": 3,
+            "hl": "https://crests.football-data.org/65.png",
+            "al": "https://crests.football-data.org/61.png",
+            "side": "h",
+            "date": "2026-12-12T17:30:00Z"
+          },
+          {
+            "h": "Brentford",
+            "a": "Man City",
+            "hg": 1,
+            "ag": 1,
+            "hl": "https://crests.football-data.org/402.png",
+            "al": "https://crests.football-data.org/65.png",
+            "side": "a",
+            "date": "2026-12-05T20:00:00Z"
+          }
+        ],
+        "h2h": [
+          {
+            "h": "Man City",
+            "a": "Leeds United",
+            "hg": 2,
+            "ag": 0,
+            "hl": "https://crests.football-data.org/65.png",
+            "al": "https://crests.football-data.org/341.png",
+            "side": "a",
+            "date": "2026-12-02T19:30:00Z"
+          },
+          {
+            "h": "Leeds United",
+            "a": "Man City",
+            "hg": 0,
+            "ag": 1,
+            "hl": "https://crests.football-data.org/341.png",
+            "al": "https://crests.football-data.org/65.png",
+            "side": "h",
+            "date": "2026-02-28T17:30:00Z"
           }
         ]
       }
@@ -24320,7 +25139,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -24580,7 +25399,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -24847,7 +25666,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -25104,7 +25923,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -25361,7 +26180,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -25628,7 +26447,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -25895,7 +26714,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -26162,7 +26981,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -26419,7 +27238,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -26686,7 +27505,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -26943,7 +27762,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -27200,7 +28019,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -27467,7 +28286,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -27727,7 +28546,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -27966,7 +28785,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -28226,7 +29045,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -28493,7 +29312,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -28753,7 +29572,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -29013,7 +29832,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -29273,7 +30092,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -29512,7 +30331,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -29772,7 +30591,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -30032,7 +30851,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -30292,7 +31111,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -30531,7 +31350,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -30791,7 +31610,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -31030,7 +31849,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -31290,7 +32109,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -31550,7 +32369,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -31810,7 +32629,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -32049,7 +32868,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -32309,7 +33128,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -32569,7 +33388,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -32808,7 +33627,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -33047,7 +33866,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -33307,7 +34126,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -33567,7 +34386,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -33806,7 +34625,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -34045,7 +34864,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -34305,7 +35124,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -34565,7 +35384,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -34825,7 +35644,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -35064,7 +35883,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -35324,7 +36143,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -35584,7 +36403,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -35823,7 +36642,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -36083,7 +36902,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -36343,7 +37162,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -36603,7 +37422,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -36863,7 +37682,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -37123,7 +37942,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -37362,7 +38181,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -37622,7 +38441,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -37882,7 +38701,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -38121,7 +38940,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -38360,7 +39179,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -38620,7 +39439,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -38880,7 +39699,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -39140,7 +39959,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -39400,7 +40219,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -39660,7 +40479,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -39920,7 +40739,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -40180,7 +40999,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -40440,7 +41259,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -40700,7 +41519,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -40960,7 +41779,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -41199,7 +42018,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -41438,7 +42257,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -41698,7 +42517,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -41958,7 +42777,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -42197,7 +43016,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -42457,7 +43276,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -42696,7 +43515,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -42956,7 +43775,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -43195,7 +44014,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -43455,7 +44274,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -43715,7 +44534,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -43975,7 +44794,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -44235,7 +45054,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -44495,7 +45314,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -44755,7 +45574,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -45015,7 +45834,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -45275,7 +46094,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -45535,7 +46354,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -45795,7 +46614,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -46055,7 +46874,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -46315,7 +47134,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -46575,7 +47394,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -46814,7 +47633,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -47053,7 +47872,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -47313,7 +48132,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -47552,7 +48371,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -47791,7 +48610,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -48030,7 +48849,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -48290,7 +49109,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -48550,7 +49369,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -48789,7 +49608,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -49049,7 +49868,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -49309,7 +50128,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -49548,7 +50367,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -49808,7 +50627,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -50047,7 +50866,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -50307,7 +51126,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -50546,7 +51365,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -50806,7 +51625,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -51045,7 +51864,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -51305,7 +52124,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -51544,7 +52363,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -51804,7 +52623,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -52064,7 +52883,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -52324,7 +53143,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -52563,7 +53382,7 @@
         }
       },
       "analysis_note": null,
-      "updated_at": "2026-12-30T14:00:29.565Z",
+      "updated_at": "2026-12-30T21:10:38.252Z",
       "source": "football-data.org",
       "recent": {
         "home": [
@@ -100144,198 +100963,6 @@
   ],
   "changes": [
     {
-      "id": "562035",
-      "match": "Preston North End FC vs Derby County FC",
-      "field": "time_confirmed",
-      "old": false,
-      "new": true,
-      "at": "2026-12-26T16:11:57.474Z"
-    },
-    {
-      "id": "562035",
-      "match": "Preston North End FC vs Derby County FC",
-      "field": "status",
-      "old": "TBD",
-      "new": "LIVE",
-      "at": "2026-12-26T16:11:57.474Z"
-    },
-    {
-      "id": "562035",
-      "match": "Preston North End FC vs Derby County FC",
-      "field": "home_goals",
-      "old": null,
-      "new": 0,
-      "at": "2026-12-26T16:11:57.474Z"
-    },
-    {
-      "id": "562035",
-      "match": "Preston North End FC vs Derby County FC",
-      "field": "away_goals",
-      "old": null,
-      "new": 0,
-      "at": "2026-12-26T16:11:57.474Z"
-    },
-    {
-      "id": "562036",
-      "match": "Charlton Athletic FC vs Southampton FC",
-      "field": "time_confirmed",
-      "old": false,
-      "new": true,
-      "at": "2026-12-26T16:11:57.474Z"
-    },
-    {
-      "id": "562036",
-      "match": "Charlton Athletic FC vs Southampton FC",
-      "field": "status",
-      "old": "TBD",
-      "new": "LIVE",
-      "at": "2026-12-26T16:11:57.474Z"
-    },
-    {
-      "id": "562036",
-      "match": "Charlton Athletic FC vs Southampton FC",
-      "field": "home_goals",
-      "old": null,
-      "new": 1,
-      "at": "2026-12-26T16:11:57.474Z"
-    },
-    {
-      "id": "562036",
-      "match": "Charlton Athletic FC vs Southampton FC",
-      "field": "away_goals",
-      "old": null,
-      "new": 1,
-      "at": "2026-12-26T16:11:57.474Z"
-    },
-    {
-      "id": "560705",
-      "match": "Everton FC vs Sunderland AFC",
-      "field": "status",
-      "old": "LIVE",
-      "new": "FT",
-      "at": "2026-12-26T20:44:14.746Z"
-    },
-    {
-      "id": "560705",
-      "match": "Everton FC vs Sunderland AFC",
-      "field": "away_goals",
-      "old": 1,
-      "new": 2,
-      "at": "2026-12-26T20:44:14.746Z"
-    },
-    {
-      "id": "560708",
-      "match": "Fulham FC vs Brighton & Hove Albion FC",
-      "field": "status",
-      "old": "LIVE",
-      "new": "FT",
-      "at": "2026-12-26T20:44:14.746Z"
-    },
-    {
-      "id": "560708",
-      "match": "Fulham FC vs Brighton & Hove Albion FC",
-      "field": "away_goals",
-      "old": 1,
-      "new": 4,
-      "at": "2026-12-26T20:44:14.746Z"
-    },
-    {
-      "id": "560709",
-      "match": "Tottenham Hotspur FC vs AFC Bournemouth",
-      "field": "status",
-      "old": "LIVE",
-      "new": "FT",
-      "at": "2026-12-26T20:44:14.746Z"
-    },
-    {
-      "id": "560711",
-      "match": "Ipswich Town FC vs Brentford FC",
-      "field": "status",
-      "old": "LIVE",
-      "new": "FT",
-      "at": "2026-12-26T20:44:14.746Z"
-    },
-    {
-      "id": "560710",
-      "match": "Hull City AFC vs Liverpool FC",
-      "field": "status",
-      "old": "NS",
-      "new": "FT",
-      "at": "2026-12-26T20:44:14.746Z"
-    },
-    {
-      "id": "560710",
-      "match": "Hull City AFC vs Liverpool FC",
-      "field": "home_goals",
-      "old": null,
-      "new": 1,
-      "at": "2026-12-26T20:44:14.746Z"
-    },
-    {
-      "id": "560710",
-      "match": "Hull City AFC vs Liverpool FC",
-      "field": "away_goals",
-      "old": null,
-      "new": 1,
-      "at": "2026-12-26T20:44:14.746Z"
-    },
-    {
-      "id": "560707",
-      "match": "Newcastle United FC vs Manchester City FC",
-      "field": "status",
-      "old": "NS",
-      "new": "LIVE",
-      "at": "2026-12-26T20:44:14.746Z"
-    },
-    {
-      "id": "560707",
-      "match": "Newcastle United FC vs Manchester City FC",
-      "field": "home_goals",
-      "old": null,
-      "new": 0,
-      "at": "2026-12-26T20:44:14.746Z"
-    },
-    {
-      "id": "560707",
-      "match": "Newcastle United FC vs Manchester City FC",
-      "field": "away_goals",
-      "old": null,
-      "new": 1,
-      "at": "2026-12-26T20:44:14.746Z"
-    },
-    {
-      "id": "562027",
-      "match": "Portsmouth FC vs Watford FC",
-      "field": "status",
-      "old": "LIVE",
-      "new": "FT",
-      "at": "2026-12-26T20:44:14.746Z"
-    },
-    {
-      "id": "562027",
-      "match": "Portsmouth FC vs Watford FC",
-      "field": "home_goals",
-      "old": 3,
-      "new": 4,
-      "at": "2026-12-26T20:44:14.746Z"
-    },
-    {
-      "id": "562027",
-      "match": "Portsmouth FC vs Watford FC",
-      "field": "away_goals",
-      "old": 1,
-      "new": 4,
-      "at": "2026-12-26T20:44:14.746Z"
-    },
-    {
-      "id": "562028",
-      "match": "Blackburn Rovers FC vs Birmingham City FC",
-      "field": "status",
-      "old": "LIVE",
-      "new": "FT",
-      "at": "2026-12-26T20:44:14.746Z"
-    },
-    {
       "id": "562028",
       "match": "Blackburn Rovers FC vs Birmingham City FC",
       "field": "away_goals",
@@ -101742,6 +102369,198 @@
       "old": null,
       "new": 1,
       "at": "2026-12-29T23:24:00.975Z"
+    },
+    {
+      "id": "560712",
+      "match": "Fulham FC vs Arsenal FC",
+      "field": "status",
+      "old": "NS",
+      "new": "LIVE",
+      "at": "2026-12-30T21:10:38.252Z"
+    },
+    {
+      "id": "560712",
+      "match": "Fulham FC vs Arsenal FC",
+      "field": "home_goals",
+      "old": null,
+      "new": 1,
+      "at": "2026-12-30T21:10:38.252Z"
+    },
+    {
+      "id": "560712",
+      "match": "Fulham FC vs Arsenal FC",
+      "field": "away_goals",
+      "old": null,
+      "new": 2,
+      "at": "2026-12-30T21:10:38.252Z"
+    },
+    {
+      "id": "560713",
+      "match": "Coventry City FC vs Brentford FC",
+      "field": "status",
+      "old": "NS",
+      "new": "LIVE",
+      "at": "2026-12-30T21:10:38.252Z"
+    },
+    {
+      "id": "560713",
+      "match": "Coventry City FC vs Brentford FC",
+      "field": "home_goals",
+      "old": null,
+      "new": 1,
+      "at": "2026-12-30T21:10:38.252Z"
+    },
+    {
+      "id": "560713",
+      "match": "Coventry City FC vs Brentford FC",
+      "field": "away_goals",
+      "old": null,
+      "new": 2,
+      "at": "2026-12-30T21:10:38.252Z"
+    },
+    {
+      "id": "560715",
+      "match": "Newcastle United FC vs Nottingham Forest FC",
+      "field": "status",
+      "old": "NS",
+      "new": "LIVE",
+      "at": "2026-12-30T21:10:38.252Z"
+    },
+    {
+      "id": "560715",
+      "match": "Newcastle United FC vs Nottingham Forest FC",
+      "field": "home_goals",
+      "old": null,
+      "new": 2,
+      "at": "2026-12-30T21:10:38.252Z"
+    },
+    {
+      "id": "560715",
+      "match": "Newcastle United FC vs Nottingham Forest FC",
+      "field": "away_goals",
+      "old": null,
+      "new": 2,
+      "at": "2026-12-30T21:10:38.252Z"
+    },
+    {
+      "id": "560717",
+      "match": "Manchester United FC vs Sunderland AFC",
+      "field": "status",
+      "old": "NS",
+      "new": "LIVE",
+      "at": "2026-12-30T21:10:38.252Z"
+    },
+    {
+      "id": "560717",
+      "match": "Manchester United FC vs Sunderland AFC",
+      "field": "home_goals",
+      "old": null,
+      "new": 2,
+      "at": "2026-12-30T21:10:38.252Z"
+    },
+    {
+      "id": "560717",
+      "match": "Manchester United FC vs Sunderland AFC",
+      "field": "away_goals",
+      "old": null,
+      "new": 0,
+      "at": "2026-12-30T21:10:38.252Z"
+    },
+    {
+      "id": "560721",
+      "match": "Crystal Palace FC vs AFC Bournemouth",
+      "field": "status",
+      "old": "NS",
+      "new": "LIVE",
+      "at": "2026-12-30T21:10:38.252Z"
+    },
+    {
+      "id": "560721",
+      "match": "Crystal Palace FC vs AFC Bournemouth",
+      "field": "home_goals",
+      "old": null,
+      "new": 0,
+      "at": "2026-12-30T21:10:38.252Z"
+    },
+    {
+      "id": "560721",
+      "match": "Crystal Palace FC vs AFC Bournemouth",
+      "field": "away_goals",
+      "old": null,
+      "new": 0,
+      "at": "2026-12-30T21:10:38.252Z"
+    },
+    {
+      "id": "560714",
+      "match": "Aston Villa FC vs Liverpool FC",
+      "field": "status",
+      "old": "NS",
+      "new": "LIVE",
+      "at": "2026-12-30T21:10:38.252Z"
+    },
+    {
+      "id": "560714",
+      "match": "Aston Villa FC vs Liverpool FC",
+      "field": "home_goals",
+      "old": null,
+      "new": 2,
+      "at": "2026-12-30T21:10:38.252Z"
+    },
+    {
+      "id": "560714",
+      "match": "Aston Villa FC vs Liverpool FC",
+      "field": "away_goals",
+      "old": null,
+      "new": 0,
+      "at": "2026-12-30T21:10:38.252Z"
+    },
+    {
+      "id": "560718",
+      "match": "Ipswich Town FC vs Chelsea FC",
+      "field": "status",
+      "old": "NS",
+      "new": "LIVE",
+      "at": "2026-12-30T21:10:38.252Z"
+    },
+    {
+      "id": "560718",
+      "match": "Ipswich Town FC vs Chelsea FC",
+      "field": "home_goals",
+      "old": null,
+      "new": 0,
+      "at": "2026-12-30T21:10:38.252Z"
+    },
+    {
+      "id": "560718",
+      "match": "Ipswich Town FC vs Chelsea FC",
+      "field": "away_goals",
+      "old": null,
+      "new": 1,
+      "at": "2026-12-30T21:10:38.252Z"
+    },
+    {
+      "id": "567400",
+      "match": "GD Estoril Praia vs FC Alverca",
+      "field": "status",
+      "old": "NS",
+      "new": "LIVE",
+      "at": "2026-12-30T21:10:38.252Z"
+    },
+    {
+      "id": "567400",
+      "match": "GD Estoril Praia vs FC Alverca",
+      "field": "home_goals",
+      "old": null,
+      "new": 1,
+      "at": "2026-12-30T21:10:38.252Z"
+    },
+    {
+      "id": "567400",
+      "match": "GD Estoril Praia vs FC Alverca",
+      "field": "away_goals",
+      "old": null,
+      "new": 0,
+      "at": "2026-12-30T21:10:38.252Z"
     }
   ]
 }
