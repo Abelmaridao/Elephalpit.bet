@@ -1,0 +1,50 @@
+name: Atualizar calendário (jogos)
+
+on:
+  schedule:
+    # A cada ~55 minutos. O cron do GitHub não aceita "de 55 em 55" de forma
+    # perfeita (55 não divide 60), por isso isto corre aos minutos 00 e 55
+    # de cada hora — ou seja, com 55 min de intervalo e depois só 5 min até
+    # à próxima. Na prática dá uma atualização por hora, quase sempre a
+    # tempo. Também podes correr manualmente a qualquer momento (botão
+    # "Run workflow" nesta aba, ou o botão "Atualizar" dentro do app).
+    - cron: "*/55 * * * *"
+  workflow_dispatch:
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - name: Obter o código
+        uses: actions/checkout@v4
+
+      - name: Instalar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Instalar dependências (se existirem)
+        run: |
+          if [ -f package.json ]; then
+            npm install --no-save
+          fi
+
+      - name: Atualizar jogos (update.mjs)
+        env:
+          FOOTBALL_API_KEY: ${{ secrets.FOOTBALL_API_KEY }}
+        run: node update.mjs
+
+      - name: Publicar alterações no calendário
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add fixtures.json
+          if git diff --cached --quiet; then
+            echo "Sem jogos novos — nada para publicar."
+          else
+            git commit -m "Atualização automática do calendário"
+            git push
+          fi
